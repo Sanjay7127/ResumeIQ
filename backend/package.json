@@ -1,0 +1,19 @@
+{
+  "name": "resumeiq-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend API for ResumeIQ AI — an AI-powered ATS resume analyzer & cover letter generator using Google Gemini.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Prakash Sanjay Palani <sanjaydamass12@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "multer": "^2.2.0",
+    "pdf-extraction": "^1.0.2"
+  }
+}
